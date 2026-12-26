@@ -1,4 +1,4 @@
-# Cisco VXLAN BGP EVPN Lab with L2VNI, L3VNI and Multicast
+# Cisco VXLAN BGP EVPN Lab with L2VNI, L3VNI and Multicast for BUM Traffic
 
 A fabric that **extends two VLANs between two leaves and routes between them**, on Cisco Nexus 9000v in Cisco Modeling Labs (CML).
 
